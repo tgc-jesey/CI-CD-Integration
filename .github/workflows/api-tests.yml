@@ -43,3 +43,4 @@ jobs:
       with:
         name: newman-html-report
         path: newman/newman-report.html
+
